@@ -14,6 +14,8 @@ O que já está pronto, o que falta e quem faz. Sem nova rodada de plano: cada l
 08 / Planilha do comparativo de valor, pronta pra receber cotação real.
 09 / Textos de onboarding, acordo de trabalho, segunda e sexta (em `planos/plano-completo-2027`).
 10 / Especificação do portal em 9 itens (em `planos/privado/sistema-de-percepcao`).
+11 / Botões da página nova e do diagnóstico ligados ao formulário de aplicação (Typebot). O diagnóstico manda o resultado junto, nas variáveis `diag_pct`, `diag_gargalo` e `diag_detalhe`.
+12 / Skill `inventario-aluna`: antes de cada CIA, peça "inventário da [nome]".
 
 ## Semana 1 · 7 a 13 de dezembro
 
@@ -25,6 +27,7 @@ O que já está pronto, o que falta e quem faz. Sem nova rodada de plano: cada l
 | Marcar as CIAs de inventário das três alunas mais avançadas | Michelle | 10 min |
 | Fechar um número só de sistemas (hoje: 20 no site, 28 no portal, 16 no mapa) | Michelle decide, Claude ajusta os textos | 15 min |
 | Mandar a especificação pro chat do portal | Michelle cola, sessão do portal constrói | 5 min |
+| Criar no Typebot as variáveis `origem`, `diag_pct`, `diag_gargalo` e `diag_detalhe` | Michelle | 10 min |
 
 ## Semana 2 · 14 a 20 de dezembro
 

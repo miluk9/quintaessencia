@@ -36,7 +36,7 @@
 <div class="cita" id="gargalo"></div>
 <p>Isso é um autodiagnóstico. Ele mostra onde olhar. O gargalo de verdade aparece numa conversa, com o seu caso na mesa.</p>
 <div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
-<a class="btn" id="cta" href="LINK_DA_APLICACAO">Quero a conversa de diagnóstico</a>
+<a class="btn" id="cta" href="#" data-aplicar="diagnostico">Quero a conversa de diagnóstico</a>
 <button class="btn linha" id="copiar">Copiar meu resultado</button>
 </div>
 </div></section>
@@ -46,6 +46,7 @@
 <button class="btn" id="ver">Ver meu retrato</button>
 </div></div>
 
+<script src="qe.js"></script>
 <script>
 const ENG={
  Produto:['Sei dizer em uma frase pra quem eu vendo e que problema resolvo','Tenho um produto ou método com começo, meio e fim','Tenho uma oferta com preço definido, que eu não mudo a cada conversa','Sei quanto sobra de cada venda'],
@@ -77,6 +78,7 @@ ver.onclick=()=>{const {r,t,p}=upd();
  barras.innerHTML=Object.keys(r).map(e=>'<div class="eg"><span>'+e+'</span><div class="barra" style="margin:0"><i style="width:'+r[e]*25+'%"></i></div><span class="mono">'+r[e]+'/4</span></div>').join('');
  gargalo.textContent=(t===16?'Tudo marcado. Vale conferir o que está em uso e medido.':'Onde olhar primeiro: '+fracas.join(' e ')+'. '+LEIT[g]);
  resumo='Diagnóstico Quinta Essência: '+p+'% ('+t+'/16). '+Object.keys(r).map(e=>e+' '+r[e]+'/4').join(', ')+'. Olhar primeiro: '+fracas.join(' e ')+'.';
+ cta.href=qeLinkAplicar('diagnostico','diag_pct='+p+'&diag_gargalo='+encodeURIComponent(fracas.join(' e '))+'&diag_detalhe='+encodeURIComponent(Object.keys(r).map(e=>e+' '+r[e]+'/4').join(', ')));
  final.style.display='block';res.style.display='none';final.scrollIntoView();
 };
 copiar.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(resumo);copiar.textContent='Copiado'};

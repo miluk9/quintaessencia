@@ -165,6 +165,18 @@ Puxa leads da web com Firecrawl, filtra pelo ICP e devolve só as empresas que e
 
 ---
 
+### 12. `/inventario-aluna`
+Lê o portal e monta o inventário do que foi construído pra uma aluna, antes da CIA. Só leitura.
+
+**Quando chamar:**
+- "Inventário da [aluna]"
+- "Prepara a CIA da [aluna]"
+- "O que está parado da [aluna]?"
+
+**Resultado:** MD + HTML em `planos/privado/inventarios/` (fora do GitHub)
+
+---
+
 ## Como usar
 
 Basta mencionar o que você quer. Claude vai entender quando chamar cada skill baseado na descrição.
