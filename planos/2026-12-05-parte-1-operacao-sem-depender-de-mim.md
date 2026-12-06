@@ -43,11 +43,11 @@ Arrumar tudo antes das 4 alunas de 2027, para elas não passarem pelos problemas
 Sem estas respostas nenhuma fase anda.
 
 01 / **Equipe: respondido em 06/12.** Só a Michelle. Thomas, Sara, Lu e Paulinha não contam como equipe disponível. Consequência: todo processo com dono "Equipe" nos SOPs do portal passa a ser do portal (automático) ou sai do programa. Nada pode depender de uma segunda pessoa.
-02 / **Alunas: respondido em 06/12.** 6 ativas hoje e 4 novas entrando em 2027. O portal mostra 4 com atividade (Carina, Madalena, Lu, Vanesa). Falta saber quem são as outras 2 e a data de entrada das 4 novas.
+02 / **Alunas: respondido em 06/12.** 6 ativas: Carina, Madalena, Lu, Vanesa, Rosângela e Thomas. A Olímpia sai. 4 novas entram na primeira semana de janeiro de 2027, que é o prazo de tudo.
 03 / **Canal das mensagens automáticas.** Recomendo começar por e-mail e aviso no portal, que já estão ligados. WhatsApp entra depois, com número só do programa.
 04 / **Sai sozinha ou passa por você.** Recomendo: lembrete e cobrança saem sozinhos. Tudo que tem opinião sobre o negócio da aluna passa por você.
 05 / **Quem assina.** "Equipe Quinta Essência" resolve e não te prende.
-06 / **O que está incluso no programa.** É a decisão mais importante desta lista. Ver processo 17 e a Parte 2.
+06 / **O que está incluso: respondido em 06/12.** Conteúdo feito pela casa só no mês 1, e só carrossel. A partir do mês 2, a aluna instala o Time de Marketing no Claude dela e produz. Ponto em aberto, levantado pela Michelle: o que faz a aluna continuar pagando depois que o time está instalado no Claude dela. Ver "Continuidade" na Parte 2.
 07 / **Por que as 5 rotinas foram pausadas.** Se foi ruído ou erro, eu corrijo antes de religar.
 08 / **N8N e Evolution.** Estão no ar? Não achei sinal. Se não estão, seguimos sem eles nesta fase.
 

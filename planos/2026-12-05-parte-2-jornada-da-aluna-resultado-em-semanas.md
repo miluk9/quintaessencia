@@ -64,7 +64,8 @@ Meta ao fim do dia 14: 10 conversas iniciadas, 3 conversas marcadas, 1 proposta 
 - **Semanas 3 e 4:** habilidade lucrativa, cliente ideal, posicionamento e bio (Gate 2). Uma entrega da casa por semana, no máximo.
 - **Semanas 5 e 6:** oferta, preço em euro, página simples, forma de receber.
 - **Semanas 7 e 8:** roteiro de conversa, proposta em 10 minutos, CRM mínimo, contrato (Gates 3 e 4).
-- **Só depois do Gate 3:** identidade visual, calendário de conteúdo, Reels.
+- **Conteúdo no mês 1:** só carrossel, feito pela casa (decisão de 06/12). São carrosséis de oferta, que apoiam as conversas do desafio.
+- **A partir do mês 2:** ela instala o Time de Marketing no Claude dela e passa a produzir. Reels e calendário completo entram depois do Gate 3.
 
 Meta ao fim da semana 8: 1 venda ou 5 propostas enviadas, que já é o critério do seu gate.
 
@@ -121,6 +122,19 @@ O critério de saída já existe: os 16 processos, cada um em um de três estado
 03 / **Semana 23:** relatório final. Ponto de partida contra hoje, nos mesmos cinco números da semana 0.
 04 / **Semana 24:** CIA de encerramento, plano dos 90 dias seguintes e a conversa de renovação, já com os números na mesa.
 05 / **Depoimento:** pedido automático quando uma conquista é registrada, não no fim.
+
+## Continuidade · por que ela segue pagando
+
+Decisão de 06/12: a casa faz carrossel no mês 1 e, a partir do mês 2, a aluna instala o Time de Marketing no Claude dela. O risco é real: o que fica instalado no Claude dela é dela, e não segura ninguém.
+
+O que segura é o que mora do lado da casa e precisa de atualização:
+
+01 / **O portal.** Placar, painel das 4 engrenagens, CRM, histórico e relatório do mês. Se ela sai, perde o painel do próprio negócio.
+02 / **A pesquisa de referências.** Feita pela casa a cada 30 dias. O time dela produz pior sem pesquisa nova.
+03 / **A atualização do time.** As versões novas de Brenda, Kelly, Desiré e Editora chegam só para quem está ativa.
+04 / **O olhar da estrategista.** Uma CIA por trimestre e o encontro mensal em grupo.
+
+Proposta de desenho (a validar): depois dos 6 meses, um plano de continuidade mensal com esses quatro itens. O "Elo Essencial" já existe na lista de produtos como clube e pode ser esse plano. A conversa de renovação acontece na semana 20, com o relatório de resultado na mão.
 
 ## Fases de implementação
 
