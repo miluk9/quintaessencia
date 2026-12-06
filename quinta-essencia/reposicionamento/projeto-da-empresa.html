@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Projeto da sua empresa · Quinta Essência</title>
+<link rel="stylesheet" href="qe.css">
+<style>
+[contenteditable]{outline:0;border-bottom:1px dashed #444}
+[contenteditable]:focus{border-bottom-color:var(--pedra);background:#141414}
+.eng4{display:grid;grid-template-columns:150px 1fr 1fr;gap:0;border:1px solid var(--linha)}
+.eng4>div{padding:20px;border-bottom:1px solid var(--linha)}
+.eng4>div:nth-child(3n+2),.eng4>div:nth-child(3n){border-left:1px solid var(--linha)}
+.eng4 .h{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.14em;color:var(--pedra);text-transform:uppercase}
+.eng4 .e{font-family:'Playfair Display',serif;font-style:italic;color:var(--pedra);font-size:19px}
+.barra-aviso{background:var(--terra);padding:10px 0;font-size:13px;text-align:center}
+@media(max-width:780px){.eng4{grid-template-columns:1fr}.eng4>div{border-left:0!important}.eng4 .h{display:none}}
+@media print{[contenteditable]{border:0}.eng4,.eng4>div{border-color:#ccc}.eng4 .e,.eng4 .h{color:#6B4629}}
+</style>
+</head>
+<body>
+<div class="barra-aviso nao-imprime">Modelo. Clique em qualquer texto tracejado pra editar. Depois, Ctrl+P e "Salvar como PDF" pra enviar.</div>
+<header class="topo"><div class="wrap"><div class="logo"><i>a</i> Quinta<span>ESSÊNCIA</span></div></div></header>
+
+<section><div class="wrap">
+<span class="label">Projeto de desenvolvimento · 180 dias</span>
+<h1 style="font-size:clamp(30px,5vw,52px)">O projeto da empresa da <span contenteditable>Nome</span></h1>
+<p class="estreito"><span contenteditable>Negócio, país e o que ela vende hoje, em uma linha.</span></p>
+<p class="mono">PREPARADO EM <span contenteditable>DD.MM.AAAA</span> · A PARTIR DO DIAGNÓSTICO E DA NOSSA CONVERSA</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="label">01 · O que eu ouvi</span>
+<h2>Onde você está hoje</h2>
+<div class="grid3" style="margin-top:24px">
+<div class="card"><span class="mono">FATURAMENTO DOS ÚLTIMOS 3 MESES</span><div class="num" style="margin-top:14px" contenteditable>€ 0</div></div>
+<div class="card"><span class="mono">CLIENTES ATIVOS</span><div class="num" style="margin-top:14px" contenteditable>0</div></div>
+<div class="card"><span class="mono">HORAS POR SEMANA NO NEGÓCIO</span><div class="num" style="margin-top:14px" contenteditable>0</div></div>
+</div>
+<div class="cita" contenteditable>A frase dela que resume o problema, com as palavras dela.</div>
+</div></section>
+
+<section><div class="wrap">
+<span class="label">02 · As 4 engrenagens</span>
+<h2>O que existe e o que vamos construir</h2>
+<div class="eng4" style="margin-top:24px">
+<div class="h">Engrenagem</div><div class="h">Situação atual</div><div class="h">Estrutura proposta</div>
+<div class="e">Produto</div><div contenteditable>Serviços avulsos, preço muda a cada conversa.</div><div contenteditable>Método próprio, oferta principal com preço em euro, oferta de entrada.</div>
+<div class="e">Marketing</div><div contenteditable>Instagram sem rotina, sem página de oferta.</div><div contenteditable>Posicionamento, página de oferta, um canal de aquisição medido.</div>
+<div class="e">Comercial</div><div contenteditable>Vende por indicação, sem registro das conversas.</div><div contenteditable>Roteiro de conversa, proposta, follow-up e pipeline.</div>
+<div class="e">Gestão</div><div contenteditable>Tudo manual e na cabeça dela.</div><div contenteditable>Números da semana, processos escritos, funcionários digitais.</div>
+</div>
+</div></section>
+
+<section><div class="wrap estreito">
+<span class="label">03 · O gargalo</span>
+<h2>Por onde a gente começa: <span contenteditable>Comercial</span></h2>
+<p contenteditable>Por que essa engrenagem vem primeiro, em duas ou três frases, ligando ao que ela contou.</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="label">04 · Os seis meses</span>
+<h2>O caminho, no seu caso</h2>
+<div class="tabela"><table>
+<tr><th>Período</th><th>O que construímos</th><th>Marco</th></tr>
+<tr><td>Semanas 1 a 4</td><td contenteditable>Cliente ideal, posicionamento, oferta e material mínimo pra explicar.</td><td contenteditable>Primeira oferta no mercado.</td></tr>
+<tr><td>Meses 2 e 3</td><td contenteditable>Página de oferta, roteiro de conversa, proposta.</td><td contenteditable>10 conversas de venda feitas e registradas.</td></tr>
+<tr><td>Meses 3 e 4</td><td contenteditable>Ajuste da oferta, canal de aquisição, follow-up.</td><td contenteditable>Um caminho de venda que se repete.</td></tr>
+<tr><td>Meses 5 e 6</td><td contenteditable>Processos, números, funcionários digitais.</td><td contenteditable>Semana que cabe na agenda e plano de 12 meses.</td></tr>
+</table></div>
+<p class="nota">Os marcos são objetivos de desenvolvimento. Não são garantia de faturamento.</p>
+</div></section>
+
+<section><div class="wrap">
+<span class="label">05 · Quem faz o quê</span>
+<div class="grid2">
+<div class="card"><h3>A Quinta entrega</h3><ul class="itens">
+<li><b>01 /</b><span contenteditable>Diagnóstico, PAP e as 6 CIAs.</span></li>
+<li><b>02 /</b><span contenteditable>Modelos, estrutura e os ativos prioritários do seu escopo.</span></li>
+<li><b>03 /</b><span contenteditable>Portal, escritório digital e funcionários digitais a partir do mês 2.</span></li></ul></div>
+<div class="card"><h3>Você faz</h3><ul class="itens">
+<li><b>01 /</b><span contenteditable>As 3 tarefas da semana.</span></li>
+<li><b>02 /</b><span contenteditable>As conversas de venda. Ninguém faz por você.</span></li>
+<li><b>03 /</b><span contenteditable>Aprovação do que recebe em até 48 horas e o placar de sexta.</span></li></ul></div>
+</div>
+</div></section>
+
+<section style="border-bottom:0"><div class="wrap estreito" style="text-align:center">
+<span class="label">06 · O investimento</span>
+<div class="num" style="font-size:64px" contenteditable>€2.500</div>
+<p style="margin-top:14px" contenteditable>à vista, ou 6 pagamentos mensais de €499,50. Garantia de 14 dias.</p>
+<p class="mono" style="margin-top:20px">PRÓXIMO PASSO · <span contenteditable>data e hora da resposta combinada</span></p>
+</div></section>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Timeline de implementação</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@300;400;500;600&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--terra:#6B4629;--pedra:#BDA78D;--preto:#0A0A0A;--off:#F5F0E8;--corpo:#b8b2a8;--linha:#242424;--caixa:#111}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--preto);color:var(--off);font-family:'Raleway',sans-serif;font-weight:300;line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:48px 16px 120px}
+@media(min-width:700px){.wrap{padding:80px 32px 140px}}
+.marca{font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--pedra);margin-bottom:24px}
+h1{font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(30px,6vw,52px);line-height:1.14;margin-bottom:24px}
+h2{font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(24px,4.4vw,32px);line-height:1.25;margin:72px 0 20px;padding-top:28px;border-top:1px solid var(--linha);scroll-margin-top:16px}
+h3{font-family:'Playfair Display',serif;font-style:italic;font-weight:400;font-size:21px;color:var(--pedra);margin:40px 0 12px}
+p{font-size:16px;color:var(--corpo);margin-bottom:14px}
+strong{color:var(--off);font-weight:600}
+a{color:var(--pedra)}
+hr{border:0;height:0;margin:0}
+ul,ol{margin:0 0 16px 20px;color:var(--corpo);font-size:16px}
+li{margin-bottom:6px}
+li::marker{color:var(--terra)}
+p.item{padding-left:44px;position:relative}
+p.item .n{position:absolute;left:0;top:2px;font-family:'DM Mono',monospace;font-size:13px;color:var(--pedra)}
+.tw{overflow-x:auto;margin:16px 0 24px;border:1px solid var(--linha)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+th{font-weight:600;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--pedra);text-align:left;padding:12px 14px;border-bottom:1px solid var(--linha);background:var(--caixa)}
+td{padding:11px 14px;border-bottom:1px solid var(--linha);color:var(--corpo);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{color:var(--off)}
+blockquote{border-left:3px solid var(--terra);background:var(--caixa);padding:18px 20px;margin:12px 0 24px}
+blockquote p{font-size:15px;color:#d6cfc3;margin-bottom:10px}
+blockquote p:last-child{margin-bottom:0}
+blockquote ol,blockquote ul{font-size:15px;color:#d6cfc3}
+pre{background:var(--caixa);border:1px solid var(--linha);padding:18px;overflow-x:auto;margin:12px 0 24px}
+code{font-family:'DM Mono',monospace;font-size:13px;color:#d6cfc3}
+pre code{line-height:1.7}
+nav{display:grid;margin:32px 0 8px;border:1px solid var(--linha)}
+nav a{display:block;padding:12px 16px;text-decoration:none;color:var(--off);font-size:14px;font-weight:500;border-bottom:1px solid var(--linha)}
+nav a:last-child{border-bottom:0}
+nav a:hover{background:var(--caixa);color:var(--pedra)}
+.topo{position:fixed;right:16px;bottom:16px;background:var(--terra);color:var(--off);text-decoration:none;font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;padding:12px 14px}
+footer{margin-top:72px;border-top:1px solid var(--linha);padding-top:20px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#666}
+@media print{body{background:#fff;color:#000}p,td,li{color:#222}.topo,nav{display:none}}
+</style></head><body><main class="wrap" id="topo">
+<div class="marca">Quinta Essência / Essência Digital</div>
+<h1>Timeline de implementação · dezembro a fevereiro</h1>
+<p>O que já está pronto, o que falta e quem faz. Sem nova rodada de plano: cada linha é uma ação com data.</p>
+<nav aria-label="Índice"><a href="#s0">O que já está feito</a><a href="#s1">Semana 1 · 7 a 13 de dezembro</a><a href="#s2">Semana 2 · 14 a 20 de dezembro</a><a href="#s3">Semana 3 · 21 a 27 de dezembro</a><a href="#s4">Semana 4 · 28 de dezembro a 3 de janeiro</a><a href="#s5">Semana 5 · 4 a 10 de janeiro · entram as alunas novas</a><a href="#s6">Semanas 6 a 8 · 11 a 31 de janeiro</a><a href="#s7">Fevereiro</a><a href="#s8">O que só entra na página quando existir</a></nav><h2 id="s0">O que já está feito</h2>
+<p class="item"><span class="n">01 /</span> Página de vendas nova, com a narrativa de construção de empresa (<code>pagina-de-vendas.html</code>).</p>
+<p class="item"><span class="n">02 /</span> Diagnóstico interativo de 16 pontos, funcionando (<code>diagnostico.html</code>).</p>
+<p class="item"><span class="n">03 /</span> Projeto da empresa, modelo editável pra reunião comercial (<code>projeto-da-empresa.html</code>).</p>
+<p class="item"><span class="n">04 /</span> Inventário do que foi construído pra cada aluna ativa, tirado do portal (pasta privada).</p>
+<p class="item"><span class="n">05 /</span> Roteiro da CIA de inventário e a mensagem de autorização pra usar o caso.</p>
+<p class="item"><span class="n">06 /</span> Roteiro da visita guiada em vídeo.</p>
+<p class="item"><span class="n">07 /</span> Pauta da série Construindo Empresas por Dentro, 7 episódios.</p>
+<p class="item"><span class="n">08 /</span> Planilha do comparativo de valor, pronta pra receber cotação real.</p>
+<p class="item"><span class="n">09 /</span> Textos de onboarding, acordo de trabalho, segunda e sexta (em <code>planos/plano-completo-2027</code>).</p>
+<p class="item"><span class="n">10 /</span> Especificação do portal em 9 itens (em <code>planos/privado/sistema-de-percepcao</code>).</p>
+<h2 id="s1">Semana 1 · 7 a 13 de dezembro</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Quem</th>
+<th>Tempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Fechar o repositório do GitHub (Settings, Danger Zone, Private)</td>
+<td>Michelle</td>
+<td>1 min</td>
+</tr>
+<tr>
+<td>Ler os 4 inventários e corrigir o que estiver errado</td>
+<td>Michelle</td>
+<td>20 min cada</td>
+</tr>
+<tr>
+<td>Mandar a mensagem de autorização pras alunas</td>
+<td>Michelle</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Marcar as CIAs de inventário das três alunas mais avançadas</td>
+<td>Michelle</td>
+<td>10 min</td>
+</tr>
+<tr>
+<td>Fechar um número só de sistemas (hoje: 20 no site, 28 no portal, 16 no mapa)</td>
+<td>Michelle decide, Claude ajusta os textos</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>Mandar a especificação pro chat do portal</td>
+<td>Michelle cola, sessão do portal constrói</td>
+<td>5 min</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s2">Semana 2 · 14 a 20 de dezembro</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Quem</th>
+<th>Tempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CIA de inventário com as três alunas mais avançadas</td>
+<td>Michelle</td>
+<td>60 min cada</td>
+</tr>
+<tr>
+<td>Registrar o ponto de partida de cada uma (5 números)</td>
+<td>Michelle na CIA</td>
+<td>dentro da CIA</td>
+</tr>
+<tr>
+<td>Passar as notas da CIA pro Claude gerar o estudo de caso</td>
+<td>Michelle manda, Claude escreve</td>
+<td>5 min</td>
+</tr>
+<tr>
+<td>Pedir 3 cotações reais pro comparativo de valor</td>
+<td>Michelle</td>
+<td>30 min</td>
+</tr>
+<tr>
+<td>Gravar a visita guiada com a primeira aluna que autorizar</td>
+<td>Michelle</td>
+<td>40 min</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s3">Semana 3 · 21 a 27 de dezembro</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Quem</th>
+<th>Tempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Colocar prints reais na seção "Por dentro dos negócios"</td>
+<td>Claude, com os links das alunas</td>
+<td></td>
+</tr>
+<tr>
+<td>Publicar o diagnóstico e ligar ao formulário de aplicação</td>
+<td>Michelle aprova, Claude publica</td>
+<td>15 min</td>
+</tr>
+<tr>
+<td>Gravar os episódios 1 e 2 da série</td>
+<td>Michelle</td>
+<td>1 h</td>
+</tr>
+<tr>
+<td>Revisar a página de vendas nova no celular e aprovar</td>
+<td>Michelle</td>
+<td>20 min</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s4">Semana 4 · 28 de dezembro a 3 de janeiro</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Quem</th>
+<th>Tempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Preencher o Projeto da Empresa de cada uma das 4 alunas novas</td>
+<td>Claude rascunha da aplicação, Michelle ajusta</td>
+<td>15 min cada</td>
+</tr>
+<tr>
+<td>Enviar acordo de trabalho e e-mail de boas-vindas</td>
+<td>Michelle</td>
+<td>20 min</td>
+</tr>
+<tr>
+<td>Conferir no portal: ponto de partida, primeira tela, marco de conquista</td>
+<td>Michelle testa, sessão do portal corrige</td>
+<td>30 min</td>
+</tr>
+<tr>
+<td>Trocar a página de vendas no ar</td>
+<td>Michelle decide a data</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s5">Semana 5 · 4 a 10 de janeiro · entram as alunas novas</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Quem</th>
+<th>Tempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semana de ativação: ponto de partida, tour, CIA 1 marcada</td>
+<td>Aluna, com e-mails automáticos</td>
+<td></td>
+</tr>
+<tr>
+<td>CIA 1 de cada uma: diagnóstico, gargalo, meta do mês</td>
+<td>Michelle</td>
+<td>60 min cada</td>
+</tr>
+<tr>
+<td>Primeira segunda com as 3 tarefas e primeira sexta com placar</td>
+<td>Portal envia</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s6">Semanas 6 a 8 · 11 a 31 de janeiro</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Quem</th>
+<th>Tempo</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primeira oferta de cada aluna nova no mercado (entre a semana 2 e a 4)</td>
+<td>Aluna, com material da casa</td>
+<td></td>
+</tr>
+<tr>
+<td>Primeiro marco de conquista registrado de cada uma</td>
+<td>Aluna registra, Michelle confirma</td>
+<td></td>
+</tr>
+<tr>
+<td>Dossiê modelo, feito com a aluna mais avançada</td>
+<td>Claude monta, Michelle revisa</td>
+<td>30 min</td>
+</tr>
+<tr>
+<td>Episódios 3 e 4 da série</td>
+<td>Michelle</td>
+<td>1 h</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s7">Fevereiro</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ação</th>
+<th>Quem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primeiro relatório do mês das alunas novas, na véspera da CIA 2</td>
+<td>Portal gera</td>
+</tr>
+<tr>
+<td>Medir: dias até a primeira oferta, tarefas feitas, aprovações em 48h</td>
+<td>Portal</td>
+</tr>
+<tr>
+<td>Conversa de renovação com quem termina o ciclo, com o dossiê na mão</td>
+<td>Michelle</td>
+</tr>
+<tr>
+<td>Decidir, com 4 semanas de dado, o que muda na página</td>
+<td>Michelle</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="s8">O que só entra na página quando existir</h2>
+<p>Três coisas da página nova são promessa de entrega. Se a página for ao ar antes de elas existirem, a aluna compra uma coisa e recebe outra.</p>
+<p class="item"><span class="n">01 /</span> <strong>Painel "Minha empresa"</strong> com estrutura na entrada e hoje. Depende do ponto de partida no portal.</p>
+<p class="item"><span class="n">02 /</span> <strong>Dossiê de evolução.</strong> Depende do modelo feito em janeiro.</p>
+<p class="item"><span class="n">03 /</span> <strong>Estudos de caso visuais.</strong> Dependem da autorização das alunas.</p>
+<p>Até lá, a página pode ir ao ar com essas três seções em versão mais curta. Já deixei o texto escrito de um jeito que funciona nos dois cenários.</p>
+<footer>Quinta Essência / 06.12.2026</footer></main>
+<a class="topo" href="#topo">Topo</a></body></html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagnóstico · Quanto do seu negócio já está construído</title>
+<link rel="stylesheet" href="qe.css">
+<style>
+.q{display:flex;gap:14px;align-items:flex-start;padding:15px 0;border-bottom:1px solid var(--linha);cursor:pointer;color:var(--cinza)}
+.q input{appearance:none;width:20px;height:20px;min-width:20px;border:1px solid var(--pedra);margin-top:3px;cursor:pointer}
+.q input:checked{background:var(--terra);border-color:var(--terra)}
+.q input:checked+span{color:var(--off)}
+.res{position:sticky;bottom:0;background:#111;border-top:1px solid var(--terra);padding:16px 0}
+.res .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.barra{height:6px;background:var(--linha);margin-top:8px}.barra i{display:block;height:6px;background:var(--terra);width:0;transition:width .3s}
+#final{display:none}
+.eg{display:grid;grid-template-columns:120px 1fr 48px;gap:14px;align-items:center;padding:10px 0}
+</style>
+</head>
+<body>
+<header class="topo"><div class="wrap"><div class="logo"><i>a</i> Quinta<span>ESSÊNCIA</span></div></div></header>
+
+<section style="padding-bottom:40px;border-bottom:0"><div class="wrap estreito">
+<span class="label">Diagnóstico · 3 minutos</span>
+<h1 style="font-size:clamp(30px,5vw,48px)">Quanto do seu negócio já está construído?</h1>
+<p>Marque só o que existe <strong>e funciona</strong> hoje. Se existe no papel e ninguém usa, não marca.</p>
+</div></section>
+
+<div class="wrap estreito" id="perguntas"></div>
+
+<section id="final"><div class="wrap estreito">
+<span class="label">O seu retrato</span>
+<h2 id="titulo"></h2>
+<p id="leitura"></p>
+<div id="barras" style="margin:26px 0"></div>
+<div class="cita" id="gargalo"></div>
+<p>Isso é um autodiagnóstico. Ele mostra onde olhar. O gargalo de verdade aparece numa conversa, com o seu caso na mesa.</p>
+<div style="margin-top:28px;display:flex;gap:14px;flex-wrap:wrap">
+<a class="btn" id="cta" href="LINK_DA_APLICACAO">Quero a conversa de diagnóstico</a>
+<button class="btn linha" id="copiar">Copiar meu resultado</button>
+</div>
+</div></section>
+
+<div class="res" id="res"><div class="wrap estreito">
+<div style="flex:1;min-width:180px"><span class="mono"><span id="n">0</span>/16 ESTRUTURAS · <span id="pct">0</span>%</span><div class="barra"><i id="b"></i></div></div>
+<button class="btn" id="ver">Ver meu retrato</button>
+</div></div>
+
+<script>
+const ENG={
+ Produto:['Sei dizer em uma frase pra quem eu vendo e que problema resolvo','Tenho um produto ou método com começo, meio e fim','Tenho uma oferta com preço definido, que eu não mudo a cada conversa','Sei quanto sobra de cada venda'],
+ Marketing:['Meu posicionamento está escrito e aparece igual em todo lugar','Tenho site ou página que explica a oferta sem eu precisar explicar','Publico conteúdo com rotina, não só quando sobra tempo','Tenho pelo menos um canal que traz conversa de venda todo mês'],
+ Comercial:['Tenho um roteiro pra conduzir a conversa de venda','Tenho apresentação e proposta prontas pra enviar','Registro cada oportunidade e sei qual é o próximo passo de cada uma','Sei quantas conversas preciso pra fechar uma venda'],
+ 'Gestão':['Olho os números do negócio toda semana','Tenho processos escritos que outra pessoa conseguiria seguir','Já deleguei ou automatizei alguma tarefa repetitiva','Tenho meta do mês e plano do trimestre']
+};
+const LEIT={
+ Produto:'Sem produto claro, marketing e comercial trabalham no vazio. É por aqui que se começa.',
+ Marketing:'Você tem o que vender, mas pouca gente certa fica sabendo. Falta o caminho até você.',
+ Comercial:'O interesse chega e se perde na conversa. Falta processo entre o "gostei" e o "fechei".',
+ 'Gestão':'O negócio anda, mas anda em cima de você. Falta número, rotina e o que delegar.'
+};
+const P=document.getElementById('perguntas');let k=0;
+for(const [e,qs] of Object.entries(ENG)){
+ const s=document.createElement('div');s.style.margin='0 0 44px';
+ s.innerHTML='<span class="mono">ENGRENAGEM 0'+(++k)+'</span><h3 style="margin-top:8px">'+e+'</h3>'+qs.map(q=>'<label class="q"><input type="checkbox" data-e="'+e+'"><span>'+q+'</span></label>').join('');
+ P.appendChild(s);
+}
+const cont=()=>{const r={};for(const e in ENG)r[e]=document.querySelectorAll('input[data-e="'+e+'"]:checked').length;return r};
+const upd=()=>{const r=cont(),t=Object.values(r).reduce((a,b)=>a+b,0),p=Math.round(t/16*100);
+ n.textContent=t;pct.textContent=p;b.style.width=p+'%';return{r,t,p}};
+document.addEventListener('change',upd);
+let resumo='';
+ver.onclick=()=>{const {r,t,p}=upd();
+ const min=Math.min(...Object.values(r)),fracas=Object.keys(r).filter(e=>r[e]===min),g=fracas[0];
+ titulo.textContent=p+'% da estrutura no lugar. '+(16-t)+' pontos pra investigar.';
+ leitura.textContent=p>=75?'Você já tem bastante coisa de pé. A pergunta agora é o que está em uso de verdade e o que dá resultado.':p>=40?'Tem base. O que falta costuma estar concentrado em uma ou duas engrenagens, e é isso que segura o resto.':'O negócio hoje depende quase todo de você. A boa notícia é que a ordem de construção fica bem clara nesse estágio.';
+ barras.innerHTML=Object.keys(r).map(e=>'<div class="eg"><span>'+e+'</span><div class="barra" style="margin:0"><i style="width:'+r[e]*25+'%"></i></div><span class="mono">'+r[e]+'/4</span></div>').join('');
+ gargalo.textContent=(t===16?'Tudo marcado. Vale conferir o que está em uso e medido.':'Onde olhar primeiro: '+fracas.join(' e ')+'. '+LEIT[g]);
+ resumo='Diagnóstico Quinta Essência: '+p+'% ('+t+'/16). '+Object.keys(r).map(e=>e+' '+r[e]+'/4').join(', ')+'. Olhar primeiro: '+fracas.join(' e ')+'.';
+ final.style.display='block';res.style.display='none';final.scrollIntoView();
+};
+copiar.onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(resumo);copiar.textContent='Copiado'};
+</script>
+</body>
+</html>
