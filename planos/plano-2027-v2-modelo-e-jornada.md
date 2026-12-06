@@ -162,6 +162,39 @@ Aqui eu discordo de parte do que você recebeu: colocar identidade, site, portf�
 
 Usa os seus 9 gates, que já estão no portal. O que muda é a ordem dentro de cada rota e o que a tela mostra.
 
+### A ordem já existe na sua trilha
+
+Correção de 06/12, a partir da sua observação: a ordem da Fase 1 do portal já é a certa para quem chega sem oferta clara. Ninguém vende para conhecidos sem conseguir explicar o que é, para quem é e como funciona.
+
+| Bloco da trilha | O que resolve | Semana prevista |
+|---|---|---|
+| 1 · Diagnóstico | Onde ela está, meta, plano de 90 dias | 1 |
+| 2 · Autoconhecimento | Habilidade lucrativa, o porquê | 1 |
+| 3 · Mercado, modelo e posicionamento | Cliente ideal, concorrência, posicionamento, bio | 2 a 4 |
+| 4 · Oferta e validação | Oferta ou MVP, preço, página, forma de receber | 5 e 6 |
+| 5 · Caixa em 30 dias | Ofertar: com ou sem audiência | 6 e 7 |
+| 6 · Primeiros entregáveis | Contrato, plano de entrega, caso | 7 e 8 |
+
+O problema que os registros mostram não é a ordem. São três outras coisas:
+
+01 / **Tempo.** O previsto é ofertar na semana 6. A Olímpia entrou em julho e em novembro ainda estava no Bloco 4. A Vanesa teve 9 CIAs sem chegar à oferta.
+02 / **Volume.** São cerca de 30 atividades antes de ofertar. Cada uma é razoável. Juntas, viram meses.
+03 / **Material visual sem limite.** A etapa "material visual" virou paleta em 3 rodadas, feed inteiro e site em dois idiomas.
+
+O ajuste, então, mantém a sua ordem e muda o tamanho de cada etapa:
+
+| Etapa | O mínimo para seguir | Limite |
+|---|---|---|
+| Cliente ideal | 1 página, validada em 1 conversa real | 1 semana |
+| Posicionamento | Uma frase que ela diz sem ler | 1 semana, junto com a anterior |
+| Produto ou MVP | Ficha da oferta: o que é, para quem, como funciona, quanto custa, prova | 1 semana |
+| Material visual | Página simples da oferta e 4 carrosséis, em modelo padrão | 1 semana, 1 rodada de ajuste |
+| Ofertar | Para quem já conhece o trabalho, com a conta inversa | Começa na semana 4 |
+
+O teste de prontidão é uma pergunta só: **ela consegue explicar em 1 minuto o que é, para quem é, como funciona e quanto custa?** Se sim, oferta. Se não, o PAP fecha só o que falta para isso.
+
+Para quem já chega vendendo (o perfil da página), as etapas que já estão resolvidas são conferidas, não refeitas, e a rota vai direto ao gargalo.
+
 ### Fase 0 · Diagnóstico (dias 1 a 5)
 - **Objetivo:** saber onde ela está, aonde quer chegar e qual gargalo vem primeiro.
 - **Ela faz:** ponto de partida (seção 8.1), autoavaliação das 4 engrenagens, horas por semana.
