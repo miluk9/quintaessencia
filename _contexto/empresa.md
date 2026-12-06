@@ -15,6 +15,8 @@ Programa de aceleração de 6 meses para brasileiros que querem vender no mercad
 
 **Público:** Brasileiras que querem empreender ou expandir pro mercado europeu
 **Foco do produto:** Organizar o negócio, ver retorno financeiro em curto prazo, ter previsibilidade e menos dependência da dona em tudo
+**Preço (dez/2026):** site com 2.500 à vista ou 6 pagamentos de 499,50. Na conversa 1 a 1, 6 de 380 para quem assina o contrato.
+**Entrada:** além de quem já vende, existe a rota de prontidão para quem tem oferta e vendeu pouco.
 **Principais entregas:**
 - Scripts e slides de aula
 - Materiais de implementação

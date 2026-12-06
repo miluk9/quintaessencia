@@ -113,7 +113,7 @@ Duas perguntas definem a rota. A primeira a página já responde em parte ("não
 | Estágio | Sinal | Encaixe no programa |
 |---|---|---|
 | 1 · Tem conhecimento | Nunca vendeu o serviço | Fora do perfil da página. Vai para a Experiência ou sessão avulsa |
-| 2 · Tem oferta, vendeu pouco | Menos de 5 clientes pagantes | Entra só com a fase de prontidão (seção 5) e ciente do ritmo |
+| 2 · Tem oferta, vendeu pouco | Menos de 5 clientes pagantes | Entra pela rota de prontidão, que passa a ser porta oficial (decisão de 06/12) |
 | 3 · Vende com irregularidade | Vende, mas o mês oscila | Perfil central |
 | 4 · Vende e está sobrecarregada | Agenda cheia, tudo passa por ela | Perfil central |
 | 5 · Vende com equipe | Tem gente, falta gestão | Perfil central |
@@ -267,10 +267,11 @@ Com os números reais de hoje, não com simulação:
 | | Hoje | Janeiro |
 |---|---|---|
 | Alunas | 6 | 10 |
-| Receita mensal se todas pagam 499,50 | 2.997 | 4.995 |
+| Receita mensal se todas pagam 499,50 (preço do site) | 2.997 | 4.995 |
+| Receita mensal se todas pagam 380 (preço no 1 a 1, com contrato) | 2.280 | 3.800 |
 | Equipe | Só você | Só você |
 
-Não sei quanto cada uma paga de fato (há preço de indicação e pagamentos quitados). O Stripe está conectado para leitura, e posso levantar o valor real se você pedir.
+Preço confirmado em 06/12: o site mostra 6 pagamentos de 499,50. Na conversa 1 a 1 o programa é vendido por 6 de 380 (2.280 no total), para quem assina o contrato. Não sei quanto cada uma das atuais paga de fato (há pagamentos quitados). O Stripe está conectado para leitura, e posso levantar o valor real se você pedir.
 
 ### Orçamento de horas por aluna (proposta)
 
@@ -284,6 +285,8 @@ Não sei quanto cada uma paga de fato (há preço de indicação e pagamentos qu
 | **Total** | **cerca de 3** |
 
 Dez alunas a 3 horas dão 30 horas por mês, mais 4 a 6 horas fixas de pesquisa de referências e preparação do grupo. Isso é uma proposta: não tenho medição de quanto você gasta hoje. O que as conversas mostram é que só com Madalena, Olímpia, Vanesa e Lu houve muitas sessões de produção em novembro.
+
+**A conta da rota de prontidão.** Ela é a que mais pede entrega da casa (o kit mínimo inteiro) e hoje paga o mesmo que as outras. A 380 por mês, com cerca de 3 horas suas, a hora sai a pouco mais de 120, antes de qualquer custo. Se a prontidão consumir 6 horas, cai para cerca de 60. Duas saídas para avaliar: a prontidão como fase paga antes do programa, ou o kit mínimo com limite escrito de 1 rodada de ajuste.
 
 **O que medir primeiro:** durante duas semanas, anotar as horas por aluna. Sem esse número, nenhuma decisão de preço ou de capacidade tem base.
 
@@ -373,7 +376,7 @@ O que pode ser religado já, sem esperar o redesenho: e-mail de boas-vindas, con
 - Margem do programa.
 - Estado do N8N, da Evolution e do ManyChat.
 
-**Divergência a resolver:** a cópia da página no repositório diz 6 pagamentos de 499,50. Outra análise leu 480. Vale conferir o que está no ar.
+**Preço:** resolvido em 06/12. Site com 499,50 por mês. No 1 a 1, 380 por mês com contrato assinado.
 
 ---
 
@@ -381,9 +384,9 @@ O que pode ser religado já, sem esperar o redesenho: e-mail de boas-vindas, con
 
 01 / **Modelo:** aceleradora próxima com poucas alunas, aceleradora com dezenas e pouca dependência de você, ou aceleradora que também vende execução?
 02 / **Capacidade:** quantas alunas ao mesmo tempo e quantas horas por semana você quer dar ao programa?
-03 / **Entrega:** você produz sites e conteúdo porque prometeu na venda ou porque a aluna não consegue sozinha?
+03 / **Entrega: respondido em 06/12.** As duas coisas. Você produz porque prometeu na venda e porque a aluna não consegue sozinha. Consequências: (a) o que é dito na conversa de venda precisa bater com a tabela 3.1, senão a promessa volta a abrir o escopo; (b) o "não consegue sozinha" se resolve com modelo padronizado e com o time instalado no Claude dela, não com você fazendo.
 04 / **Sucesso:** o que precisa acontecer no negócio de uma aluna para você considerar que deu certo?
-05 / **Entrada:** você mantém o que a página diz e recusa quem ainda não vende, ou cria a rota de prontidão como porta oficial?
+05 / **Entrada: respondido em 06/12.** A rota de prontidão vira porta oficial para quem tem oferta e vendeu pouco. A página precisa dizer isso, porque hoje ela exclui esse perfil.
 06 / **Melhor caso:** qual foi o melhor resultado financeiro de uma aluna até hoje, com antes e depois? É o primeiro caso a documentar.
 
-A 03 e a 05 mudam o desenho inteiro.
+Ficam abertas a 01, a 02, a 04 e a 06. E uma nova: **o que já foi prometido às 4 alunas de janeiro** na conversa de venda.
