@@ -34,3 +34,6 @@ tarefas.md
 # Sistema
 .DS_Store
 node_modules/
+
+# dados de alunas: nao vai para o GitHub
+planos/privado/
