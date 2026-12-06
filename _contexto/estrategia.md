@@ -14,6 +14,8 @@ Ajuste e estruturação — refinando o modelo das duas empresas para maior gera
 
 **Essência Digital, plataforma (em avaliação):** A dor de pipeline e comercial apareceu na Salomé e nas clientes. Ideia: plataforma própria para B2Bs (CRM + WhatsApp + automação + funcionários digitais), no modelo de Kommo e GoHighLevel. Caminho mais provável: white label (ex: GoHighLevel SaaS Mode) + implementação feita + funcionários digitais por cima (analista de pipeline, follow-up, resumo de call no CRM) + contexto europeu (RGPD) como diferencial. Modelo de receita a testar: setup de implementação + mensalidade da plataforma + funcionários digitais como upgrade. Salomé como cliente piloto.
 
+**Quinta Essência, prioridade de dezembro de 2026:** 6 alunas ativas e 4 novas entrando em 2027. Arrumar a operação e a jornada antes da entrada delas, para não repetir os problemas de hoje. Planos em `planos/2026-12-05-parte-1-operacao-sem-depender-de-mim.md` e `planos/2026-12-05-parte-2-jornada-da-aluna-resultado-em-semanas.md`. Equipe: só a Michelle.
+
 ## O que pode esperar
 
 - Projetos de conteúdo que não conectam diretamente com vendas ou posicionamento das duas empresas

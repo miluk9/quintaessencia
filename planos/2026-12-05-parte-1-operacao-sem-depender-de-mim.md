@@ -34,12 +34,16 @@ Dois sinais de preço do problema: o caso Salomé (sistema comercial inteiro por
 | 17 | Conteúdo das alunas | Feito por você | Deixa de estar incluso. Vira o Time de Marketing que ela opera, ou serviço pago | Aluna ou serviço à parte |
 | 18 | Entrega da Essência Digital | Você implementa tudo | Diagnóstico pago, 3 pacotes fechados, pagamento antes | Colaborador que assume a ED |
 
+## Prioridade definida em 06/12
+
+Arrumar tudo antes das 4 alunas de 2027, para elas não passarem pelos problemas de hoje. A ordem das fases segue igual, mas as Fases 1 e 2 e as Fases A, B, C e F da Parte 2 têm que estar prontas antes da primeira entrada.
+
 ## Fase 0 · Decisões (esta semana, 2 horas suas)
 
 Sem estas respostas nenhuma fase anda.
 
-01 / **Quem é a equipe de verdade.** O contexto do workspace diz que você opera sozinha. Nas reuniões aparecem Thomas, Sara, Lu ou Paulinha e, na ED, 15 colaboradores. Preciso de uma lista: nome, o que faz, quantas horas.
-02 / **Quantas alunas ativas existem.** 5, 13 ou 19. Vamos fechar uma lista com data de início e de fim de cada uma.
+01 / **Equipe: respondido em 06/12.** Só a Michelle. Thomas, Sara, Lu e Paulinha não contam como equipe disponível. Consequência: todo processo com dono "Equipe" nos SOPs do portal passa a ser do portal (automático) ou sai do programa. Nada pode depender de uma segunda pessoa.
+02 / **Alunas: respondido em 06/12.** 6 ativas hoje e 4 novas entrando em 2027. O portal mostra 4 com atividade (Carina, Madalena, Lu, Vanesa). Falta saber quem são as outras 2 e a data de entrada das 4 novas.
 03 / **Canal das mensagens automáticas.** Recomendo começar por e-mail e aviso no portal, que já estão ligados. WhatsApp entra depois, com número só do programa.
 04 / **Sai sozinha ou passa por você.** Recomendo: lembrete e cobrança saem sozinhos. Tudo que tem opinião sobre o negócio da aluna passa por você.
 05 / **Quem assina.** "Equipe Quinta Essência" resolve e não te prende.
