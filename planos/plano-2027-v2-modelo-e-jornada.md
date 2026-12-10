@@ -230,7 +230,7 @@ Para quem já chega vendendo (o perfil da página), as etapas que já estão res
 ### Fase 5 · Previsibilidade e encerramento (semanas 17 a 24)
 - **Objetivo:** decidir por número e sair com o escritório digital montado.
 - **Ela faz:** painel das 4 engrenagens, uma alavanca, o que delegar.
-- **Critério (Gates 8 e 9):** estado dos 16 processos com prova e plano dos 90 dias seguintes.
+- **Critério (Gates 8 e 9):** estado dos 28 sistemas com prova e plano dos 90 dias seguintes.
 
 A aluna avança por critério, não por calendário. As semanas são referência para medir "gate no prazo".
 

@@ -318,7 +318,7 @@ Uma entrega da casa por semana, no máximo. Na semana 5, sessão em grupo para i
 | Gate | Pergunta |
 |---|---|
 | 8 · Painel e alavanca | Ela decide olhando números das 4 engrenagens e sabe o que delegar? |
-| 9 · Encerramento | Em que estado estão os 16 processos, e qual é o plano dos próximos 90 dias? |
+| 9 · Encerramento | Em que estado estão os 28 sistemas, e qual é o plano dos próximos 90 dias? |
 
 ### 3.9 Como medir
 
@@ -350,7 +350,7 @@ As metas 01 e 06 são sugestões minhas, sem histórico para sustentar. Vale rev
 
 | Semana | O que acontece |
 |---|---|
-| 20 | O portal mostra os 16 processos com estado e prova. Conversa de renovação marcada |
+| 20 | O portal mostra os 28 sistemas com estado e prova. Conversa de renovação marcada |
 | 20 a 23 | O PAP é só fechar o que falta |
 | 23 | Relatório final: ponto de partida contra hoje, nos mesmos 5 números |
 | 24 | CIA de encerramento, plano dos 90 dias seguintes |
@@ -564,7 +564,7 @@ O QUE FICOU PARADO
 1.
 2.
 
-OS 16 PROCESSOS (só no relatório final)
+OS 28 SISTEMAS (só no relatório final)
 [processo] · [não estruturado / implementado / em funcionamento] · [prova]
 ```
 

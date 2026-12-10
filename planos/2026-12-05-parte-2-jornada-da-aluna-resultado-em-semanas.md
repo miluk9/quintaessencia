@@ -19,7 +19,7 @@ Uma ressalva: as 12 vendas da Madalena no portal são dados de exemplo. Hoje nã
 
 Isso é uma recomendação minha, tirada do item 2 acima. Não é um resultado medido, porque ainda não há venda registrada pra comparar.
 
-**A aluna executa, a casa entrega o modelo.** O mapa dos 16 processos já separa "a Quinta Essência entrega pronto", "a aluna executa" e "validamos juntas". Na prática essa divisão não está sendo seguida. A sua garantia (o programa continua até a meta inicial, desde que ela faça 50% do combinado) só funciona se o portal medir esses 50%.
+**A aluna executa, a casa entrega o modelo.** O mapa dos processos já separa "a Quinta Essência entrega pronto", "a aluna executa" e "validamos juntas". Na prática essa divisão não está sendo seguida. A sua garantia (o programa continua até a meta inicial, desde que ela faça 50% do combinado) só funciona se o portal medir esses 50%.
 
 ## A jornada, semana a semana
 
@@ -75,7 +75,7 @@ Entrega documentada, conteúdo com rotina, captação medida, vendas com etapa e
 
 ### Semanas 17 a 24 · Previsibilidade e encerramento
 
-Painel com os números das 4 engrenagens, uma alavanca escolhida, o que delegar (Gate 8). Encerramento com o estado dos 16 processos e o plano dos 90 dias seguintes (Gate 9).
+Painel com os números das 4 engrenagens, uma alavanca escolhida, o que delegar (Gate 8). Encerramento com o estado dos 28 sistemas e o plano dos 90 dias seguintes (Gate 9).
 
 ## Como medir
 
@@ -115,9 +115,9 @@ Esses dois rituais, segunda e sexta, já estão escritos nos seus processos. Só
 
 ## Como ela termina com tudo implementado
 
-O critério de saída já existe: os 16 processos, cada um em um de três estados (não estruturado, implementado, em funcionamento).
+O critério de saída já existe: os 28 sistemas das 4 engrenagens, cada um em um de três estados (falta, em construção, existe).
 
-01 / **Semana 20:** o portal mostra os 16 processos com o estado de cada um e a prova (link, arquivo, print).
+01 / **Semana 20:** o portal mostra os 28 sistemas com o estado de cada um e a prova (link, arquivo, print).
 02 / **Semanas 20 a 23:** o PAP dessas semanas é só fechar o que falta.
 03 / **Semana 23:** relatório final. Ponto de partida contra hoje, nos mesmos cinco números da semana 0.
 04 / **Semana 24:** CIA de encerramento, plano dos 90 dias seguintes e a conversa de renovação, já com os números na mesa.
